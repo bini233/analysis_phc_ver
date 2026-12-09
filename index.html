@@ -1,0 +1,806 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; font-src 'none'; base-uri 'none'; form-action 'none'"><title>PHC | Weekly Sales Review</title><style>
+:root{--navy:#23364f;--ink:#243247;--muted:#65758a;--line:#e1e6ee;--blue:#4169ae;--green:#158068;--red:#b84943;--gold:#b88b48;--bg:#f3f5f8}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 'Pretendard','Malgun Gothic','맑은 고딕',Arial,sans-serif}button,select,textarea,input{font:inherit}button,select{cursor:pointer}button{border:1px solid var(--line);background:white;color:var(--ink);border-radius:8px;padding:9px 14px;font-weight:600}button:hover{border-color:var(--blue);color:var(--blue)}button.primary{background:var(--navy);color:white;border-color:var(--navy)}button.small{padding:6px 10px;font-size:12px}aside{width:224px;position:fixed;inset:0 auto 0 0;background:#fff;border-right:1px solid var(--line);padding:29px 18px;display:flex;flex-direction:column}.brand{font-size:25px;font-weight:800;letter-spacing:-1px;color:var(--navy)}.brand small{display:block;font-size:10px;letter-spacing:1.8px;color:var(--muted);font-weight:600}nav{margin-top:34px;display:grid;gap:7px}nav a{padding:11px 12px;color:#516179;border-radius:7px;text-decoration:none;font-size:13px}nav a:hover{background:#edf2f9;color:var(--blue)}.privacy{margin-top:auto;color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:17px}.dot{display:inline-block;background:var(--green);width:8px;height:8px;border-radius:50%;margin-right:6px}main{margin-left:224px;max-width:1700px;padding:28px 32px 60px}h1{font-size:30px;letter-spacing:-1.3px;margin:5px 0}h2{font-size:19px;letter-spacing:-.5px;margin:0 0 4px}h3{font-size:15px;margin:0 0 5px}p{margin:4px 0}.muted{color:var(--muted);font-size:12px}.eyebrow{font-size:11px;letter-spacing:1.6px;font-weight:700;color:var(--blue)}.head{display:flex;align-items:end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:21px}.actions{display:flex;gap:8px;flex-wrap:wrap}.panel{background:#fff;border:1px solid var(--line);border-radius:13px;padding:20px;margin-bottom:17px;box-shadow:0 2px 8px #23364f05;scroll-margin-top:15px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:17px}.upload-grid,.kpis,.twocol{display:grid;gap:13px}.upload-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.upload{border:1px dashed #bdcadb;border-radius:10px;padding:15px;min-height:154px;display:flex;flex-direction:column;gap:8px;background:#fafbfd}.upload.drag{border-color:var(--blue);background:#eaf1fc}.upload button{align-self:start;margin-top:auto}.file-name{overflow-wrap:anywhere;color:var(--green);font-size:12px}.error{color:var(--red);font-size:12px;overflow-wrap:anywhere}.kpis{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:16px}.kpi{background:white;border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}.kpi .value{font-size:clamp(18px,2vw,27px);font-weight:750;letter-spacing:-.7px;margin:9px 0 5px;overflow-wrap:anywhere}.kpi .caption{font-size:12px;color:var(--muted)}.up{color:var(--green)}.down{color:var(--red)}.twocol{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.chart{min-width:0;overflow:auto}.chart svg{display:block;width:100%;min-width:440px;height:auto}.legend{display:flex;gap:15px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:8px 0}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}.bars{display:grid;gap:13px;margin-top:15px}.barrow{display:grid;grid-template-columns:minmax(85px,1.1fr) minmax(70px,2fr) minmax(80px,auto);align-items:center;gap:8px;font-size:12px}.barrow span:first-child{overflow-wrap:anywhere}.track{height:10px;background:#eff2f6;border-radius:4px;overflow:hidden}.track i{display:block;height:100%;background:var(--blue);border-radius:4px}.barval{text-align:right;font-variant-numeric:tabular-nums}.warning{border:1px solid #ead9b4;background:#fffaf0;padding:11px 13px;border-radius:8px;color:#805e27;margin:8px 0;font-size:12px;white-space:pre-wrap}.empty{padding:35px 12px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:9px;background:#fafbfd}.tablewrap{overflow:auto;max-height:430px}table{width:100%;border-collapse:collapse;font-size:12px;white-space:nowrap}th,td{padding:10px 9px;border-bottom:1px solid #edf0f4;text-align:right}th:first-child,td:first-child{text-align:left;white-space:normal;min-width:110px}th{position:sticky;top:0;background:#f5f7fa;color:#59697e;font-weight:600}tr:hover td{background:#f8fafc}.summary{display:grid;gap:9px;margin:10px 0}.summary div{border-left:3px solid #b0c1db;padding:8px 12px;background:#f7f9fc}.pill{background:#e9eff8;color:#3f5c82;border-radius:5px;padding:4px 8px;font-size:11px;font-weight:650}select{padding:8px;border:1px solid #d5dfeb;border-radius:7px;background:white;max-width:100%;color:var(--ink)}textarea{width:100%;min-height:110px;resize:vertical;border:1px solid var(--line);border-radius:8px;padding:12px;color:var(--ink);margin:9px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:350px;overflow:auto;padding:13px;background:#f6f8fb;border-radius:8px;font:13px/1.7 inherit}details{margin-top:12px}summary{cursor:pointer;font-weight:600;color:var(--blue)}.source{color:var(--muted);font-size:12px;white-space:normal;max-width:500px}.split{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.demo{background:#fff4db;color:#7b5a19;padding:10px 15px;margin-bottom:13px;border-radius:8px;font-weight:600}.foot{color:var(--muted);font-size:12px;text-align:right}.negative{color:var(--red)}@media(max-width:1050px){aside{width:175px}main{margin-left:175px;padding:24px 19px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.upload-grid{grid-template-columns:1fr}.upload{min-height:0}.twocol{grid-template-columns:1fr}}@media(max-width:680px){aside{position:static;width:auto;padding:15px 18px}.brand small{display:inline;margin-left:8px}nav{display:flex;overflow:auto;margin-top:10px;gap:4px}nav a{white-space:nowrap;padding:6px}.privacy{display:none}main{margin:0;padding:16px 12px}.panel{padding:14px}h1{font-size:24px}.kpis{gap:7px}.kpi{padding:12px}}@media print{aside,.actions,#upload,#weekpick,.no-print{display:none!important}main{margin:0;padding:0;background:white}.panel,.kpi{break-inside:avoid;box-shadow:none}.tablewrap{max-height:none}.chart{overflow:visible}.twocol{grid-template-columns:1fr 1fr}body{background:white}}
+</style></head><body><aside><div class="brand">PHC<small>WEEKLY SALES REVIEW</small></div><nav><a href="#overview">01　주간 리포트</a><a href="#trend">02　매출 추이 · BHAG</a><a href="#channels">03　채널 · 카테고리</a><a href="#kakao">04　카카오톡 분석</a><a href="#narrative">05　보고 문안</a></nav><div class="privacy"><span class="dot"></span>브라우저 내 로컬 분석<p>자료는 서버로 보내지 않으며 새로고침 시 사라집니다.</p></div></aside><main><header class="head" id="overview"><div><div class="eyebrow">PARNAS HOTEL COLLECTION · SALES INTELLIGENCE</div><h1>주차별 매출 분석</h1><p class="muted">주간 실적, 카카오톡 주문 통계 및 보고 문안을 한 화면에서 확인합니다.</p></div><div class="actions"><button id="demo">예시 데이터 보기</button><button id="reset">초기화</button><button id="print" class="primary">인쇄 / PDF 저장</button></div></header><section class="panel" id="upload"><div class="section-head"><div><h2>분석 자료 연결</h2><p class="muted">엑셀 2개 및 보고 문안 1개 · 파일 선택 또는 드래그 앤 드롭</p></div><span id="status" class="pill">0 / 3 연결</span></div><div class="upload-grid" id="uploads"></div><details><summary>보고 문안 직접 붙여넣기</summary><textarea id="paste" placeholder="월요일 팀장님 보고 문안을 여기에 붙여넣으세요."></textarea><button id="applyPaste">문안 분석</button></details></section><div id="report"></div><footer class="foot">PHC Weekly Sales Review · 파일은 이 브라우저 메모리에서만 처리됩니다.</footer></main><script>window.xlsxWarnings=[];
+// Minimal local OOXML reader. No network, external libraries or formula evaluation.
+const xlsxLocal={utils:{sheet_to_json:sheet=>sheet},read:async function(buffer){
+ const v=new DataView(buffer), u=new Uint8Array(buffer), decoder=new TextDecoder();
+ if(u.length<22) throw Error('올바른 .xlsx 파일이 아닙니다.');
+ let e=-1; for(let i=u.length-22;i>=Math.max(0,u.length-65557);i--) if(v.getUint32(i,true)===0x06054b50){e=i;break;}
+ if(e<0) throw Error('엑셀 파일이 손상되었거나 암호화되어 있습니다.');
+ let p=v.getUint32(e+16,true), count=v.getUint16(e+10,true), files=new Map(), expanded=0;
+ for(let i=0;i<count;i++){
+  if(p+46>u.length||v.getUint32(p,true)!==0x02014b50)throw Error('지원하지 않는 ZIP 형식입니다.');
+  let method=v.getUint16(p+10,true),size=v.getUint32(p+20,true),plain=v.getUint32(p+24,true),n=v.getUint16(p+28,true),x=v.getUint16(p+30,true),c=v.getUint16(p+32,true),off=v.getUint32(p+42,true),name=decoder.decode(u.subarray(p+46,p+46+n));
+  files.set(name,{method,size,plain,off});p+=46+n+x+c;
+ }
+ async function get(name){const f=files.get(name);if(!f)return null;expanded+=f.plain;if(expanded>100*1024*1024||f.plain>40*1024*1024)throw Error('압축 해제 용량 제한을 초과했습니다.');let q=f.off;if(q+30>u.length||v.getUint32(q,true)!==0x04034b50)throw Error('ZIP 항목 오류');q+=30+v.getUint16(q+26,true)+v.getUint16(q+28,true);if(q+f.size>u.length)throw Error('ZIP 항목이 잘렸습니다.');let data=u.subarray(q,q+f.size);if(f.method===8){const reader=new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader();let chunks=[],total=0;while(true){let {done,value}=await reader.read();if(done)break;total+=value.length;if(total>f.plain||total>40*1024*1024){await reader.cancel();throw Error('압축 해제 제한 초과');}chunks.push(value);}data=new Uint8Array(total);let k=0;for(let a of chunks){data.set(a,k);k+=a.length;}}else if(f.method!==0)throw Error('지원하지 않는 압축 방식');return decoder.decode(data);}
+ const xml=async name=>{let t=await get(name);if(t===null)return null;let doc=new DOMParser().parseFromString(t,'application/xml');if(doc.querySelector('parsererror'))throw Error('엑셀 XML 읽기 오류');return doc;};
+ const elems=(node,name)=>Array.from(node?.getElementsByTagNameNS('*',name)||[]);const str=node=>elems(node,'t').map(x=>x.textContent).join('');
+ const wb=await xml('xl/workbook.xml'),rels=await xml('xl/_rels/workbook.xml.rels');if(!wb||!rels)throw Error('엑셀 통합문서 정보를 읽지 못했습니다.');
+ const rel=new Map(elems(rels,'Relationship').map(x=>[x.getAttribute('Id'),x.getAttribute('Target')]));
+ const strings=elems(await xml('xl/sharedStrings.xml'),'si').map(str);const Sheets={},SheetNames=[];let missingFormula=0;
+ for(const sh of elems(wb,'sheet')){const name=sh.getAttribute('name'),rid=sh.getAttributeNS('http://schemas.openxmlformats.org/officeDocument/2006/relationships','id')||sh.getAttribute('r:id');let target=rel.get(rid);if(!target)continue;const path=target.startsWith('/')?target.slice(1):new URL(target,'https://local.invalid/xl/workbook.xml').pathname.slice(1);let doc=await xml(path);if(!doc)continue;const rows=[];for(const r of elems(doc,'row')){const row=[];for(const c of elems(r,'c')){let a=c.getAttribute('r')?.match(/^[A-Z]+/i)?.[0]||'A',col=0;for(const ch of a.toUpperCase())col=col*26+ch.charCodeAt(0)-64;col--;const t=c.getAttribute('t'),value=elems(c,'v')[0]?.textContent;let val=null;if(t==='inlineStr')val=str(c);else if(t==='s')val=strings[Number(value)]??null;else if(t==='str'||t==='e'||t==='b')val=value??null;else if(value!==undefined&&value!=='')val=Number.isFinite(Number(value))?Number(value):value;if(elems(c,'f').length&&val===null)missingFormula++;row[col]=val;}if(row.some(x=>x!==undefined&&x!==null&&x!==''))rows.push(row);}Sheets[name]=rows;SheetNames.push(name);}
+ return {Sheets,SheetNames,warnings:missingFormula?[`수식 계산 결과가 저장되지 않은 셀 ${missingFormula}개가 있습니다. Excel에서 다시 계산·저장 후 확인하세요.`]:[]};
+}};
+const MAX_FILE_SIZE = 20 * 1024 * 1024;
+const CATEGORY_NAMES = ["센트", "라이프스타일", "고메", "특판", "침구(베딩)", "타월류"];
+const CHANNEL_ALIASES = [
+    [/자사몰/i, "자사몰", "온라인"],
+    [/gs\s*shop/i, "GS Shop", "온라인"],
+    [/카카오/i, "카카오톡 선물하기", "온라인"],
+    [/현대.*몰/i, "현대M몰", "온라인"],
+    [/신세계.*몰/i, "신세계 V몰", "온라인"],
+    [/마켓\s*컬리|컬리/i, "마켓컬리", "온라인"],
+    [/메종/i, "메종부티크", "온라인"],
+    [/오늘의\s*집/i, "오늘의집", "온라인"],
+    [/lg.*라이프케어|라이프케어/i, "LG 라이프케어", "온라인"],
+    [/삼성.*블루베리|블루베리/i, "삼성블루베리몰", "온라인"],
+    [/쿠팡/i, "쿠팡", "온라인"],
+    [/ssg/i, "SSG", "온라인"],
+    [/네이버/i, "네이버스토어", "온라인"],
+    [/롯데온/i, "롯데온", "온라인"],
+    [/ic\s*\(phc\s*부티크\)|phc\s*부티크|부티크/i, "PHC 부티크", "오프라인"],
+    [/phc\s*\(pb샵\)|pb샵/i, "PHC(PB샵)", "오프라인"],
+    [/청담마리/i, "청담마리", "오프라인"],
+    [/ic\s*spa/i, "IC_SPA", "오프라인"],
+    [/w\s*spa/i, "W_SPA", "오프라인"],
+    [/b2b|특판/i, "특판", "오프라인"],
+];
+function text(value) {
+    return value === null || value === undefined ? "" : String(value).trim();
+}
+function number(value) {
+    if (typeof value === "number" && Number.isFinite(value))
+        return value;
+    const raw = text(value);
+    if (!raw || raw === "-" || raw === "#DIV/0!")
+        return null;
+    const cleaned = raw.replace(/,/g, "").replace(/[₩$€%\s]/g, "");
+    const parsed = Number(cleaned);
+    return Number.isFinite(parsed) ? parsed : null;
+}
+function ratio(value) {
+    const raw = text(value);
+    const parsed = number(value);
+    if (parsed === null)
+        return null;
+    return raw.includes("%") ? parsed / 100 : parsed;
+}
+function isEmptyRow(row) {
+    return !row.some((value) => text(value) !== "");
+}
+function readMatrix(workbook, sheetName, xlsx) {
+    const sheet = workbook.Sheets[sheetName];
+    if (!sheet)
+        throw new Error(`'${sheetName}' 시트를 찾을 수 없습니다.`);
+    return xlsx.utils.sheet_to_json(sheet, {
+        header: 1,
+        defval: null,
+        blankrows: false,
+        raw: true,
+    }).filter((row) => !isEmptyRow(row));
+}
+function findSheet(workbook, include) {
+    return workbook.SheetNames.find((name) => name.trim().toLowerCase().includes(include.toLowerCase()));
+}
+function findYear(matrix, fallback = new Date().getFullYear()) {
+    for (const row of matrix.slice(0, 12)) {
+        for (const cell of row) {
+            const match = text(cell).match(/(?:20)?(\d{2})\s*년/);
+            if (match)
+                return 2000 + Number(match[1]);
+        }
+    }
+    return fallback;
+}
+function parseMonth(value) {
+    const match = text(value).match(/(?:^|[^\d])(\d{1,2})\s*월/);
+    if (!match)
+        return null;
+    const month = Number(match[1]);
+    return month >= 1 && month <= 12 ? month : null;
+}
+function parseWeekLabel(value, year, parentMonth) {
+    const label = text(value);
+    const match = label.match(/(\d{1,2})\s*[/.]\s*(\d{1,2})\s*[~–—-]\s*(\d{1,2})\s*[/.]\s*(\d{1,2})/);
+    if (!match)
+        return null;
+    const startMonth = Number(match[1]);
+    const startDay = Number(match[2]);
+    const endMonth = Number(match[3]);
+    const endDay = Number(match[4]);
+    let startYear = year;
+    let endYear = year;
+    if (endMonth < startMonth || (startMonth === 12 && endMonth === 1)) {
+        if (parentMonth === 1)
+            startYear = year - 1;
+        else
+            endYear = year + 1;
+    }
+    const iso = (y, m, d) => `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+    const start = iso(startYear, startMonth, startDay);
+    const end = iso(endYear, endMonth, endDay);
+    return { key: start, label, start, end };
+}
+function weekHeaderRow(matrix, before, windowSize = 5) {
+    let bestIndex = -1;
+    let bestCount = 0;
+    const start = Math.max(0, before - windowSize);
+    for (let index = start; index < before; index++) {
+        const count = matrix[index].filter((cell) => /\d{1,2}\s*[/.]\s*\d{1,2}\s*[~–—-]\s*\d{1,2}/.test(text(cell))).length;
+        if (count > bestCount) {
+            bestCount = count;
+            bestIndex = index;
+        }
+    }
+    return bestIndex;
+}
+function weekPeriodsByColumn(matrix, headerIndex, year) {
+    const periodIndex = weekHeaderRow(matrix, headerIndex);
+    if (periodIndex < 0)
+        return new Map();
+    const periodRow = matrix[periodIndex];
+    let monthRow = [];
+    for (let index = periodIndex - 1; index >= Math.max(0, periodIndex - 3); index--) {
+        const monthMatches = matrix[index].filter((cell) => parseMonth(cell) !== null).length;
+        if (monthMatches > matrix[periodIndex - 1]?.filter((cell) => parseMonth(cell) !== null).length)
+            monthRow = matrix[index];
+        if (monthMatches > 2) {
+            monthRow = matrix[index];
+            break;
+        }
+    }
+    const result = new Map();
+    let active = null;
+    let activeMonth;
+    const width = Math.max(periodRow.length, matrix[headerIndex].length);
+    for (let column = 0; column < width; column++) {
+        const month = parseMonth(monthRow[column]);
+        if (month !== null)
+            activeMonth = month;
+        const parsed = parseWeekLabel(periodRow[column], year, activeMonth);
+        if (parsed)
+            active = parsed;
+        if (active)
+            result.set(column, active);
+    }
+    return result;
+}
+function normalizeChannel(value) {
+    const raw = value.trim();
+    for (const [pattern, name, segment] of CHANNEL_ALIASES) {
+        if (pattern.test(raw))
+            return { name, segment };
+    }
+    return null;
+}
+function normalizeCategory(value) {
+    const raw = value.trim();
+    if (/^(?:소계|총합|합계|전체|매출|매출 조정분|조정분)$/i.test(raw))
+        return null;
+    if (/센트|향|디퓨저|캔들|룸스프레이/i.test(raw))
+        return "센트";
+    if (/라이프스타일|베딩|침구|타월|베개|배스로브|배스웨어/i.test(raw))
+        return "라이프스타일";
+    if (/고메|커리|식품/i.test(raw))
+        return "고메";
+    if (/특판|b2b/i.test(raw))
+        return "특판";
+    if (CATEGORY_NAMES.includes(raw))
+        return raw;
+    return null;
+}
+function findMetricRow(matrix, primary, secondary) {
+    let bestIndex = -1;
+    let bestScore = 0;
+    matrix.forEach((row, index) => {
+        const primaryCount = row.filter((cell) => text(cell) === primary).length;
+        const secondaryCount = row.filter((cell) => text(cell) === secondary).length;
+        const score = primaryCount + secondaryCount;
+        if (primaryCount > 2 && secondaryCount > 1 && score > bestScore) {
+            bestIndex = index;
+            bestScore = score;
+        }
+    });
+    return bestIndex;
+}
+function parseSummary(matrix) {
+    const warnings = [];
+    let headerIndex = -1;
+    let bestCount = 0;
+    matrix.forEach((row, index) => {
+        const count = row.filter((cell) => text(cell).toUpperCase() === "BHAG").length;
+        if (count >= 3 && row.some((cell) => text(cell) === "실적") && count > bestCount) {
+            headerIndex = index;
+            bestCount = count;
+        }
+    });
+    if (headerIndex < 0) {
+        return { months: [], annualGoal: null, annualActual: null, annualAttainment: null, warnings: ["Summary의 BHAG/실적 헤더를 찾지 못했습니다."] };
+    }
+    const headers = matrix[headerIndex];
+    const revenueRow = matrix.slice(headerIndex + 1, headerIndex + 8).find((row) => row.some((cell) => text(cell) === "매출"));
+    if (!revenueRow) {
+        return { months: [], annualGoal: null, annualActual: null, annualAttainment: null, warnings: ["Summary에서 매출 행을 찾지 못했습니다."] };
+    }
+    let monthRow = [];
+    for (let index = headerIndex - 1; index >= Math.max(0, headerIndex - 5); index--) {
+        if (matrix[index].filter((cell) => parseMonth(cell) !== null).length >= 3) {
+            monthRow = matrix[index];
+            break;
+        }
+    }
+    const monthIndexes = headers.flatMap((cell, index) => text(cell).toUpperCase() === "BHAG" ? [index] : []);
+    const months = [];
+    for (const goalIndex of monthIndexes) {
+        let month = null;
+        for (let column = goalIndex; column >= 0; column--) {
+            month = parseMonth(monthRow[column]);
+            if (month !== null)
+                break;
+        }
+        if (month === null || months.some(m => m.month === month))
+            continue;
+        const goal = number(revenueRow[goalIndex]);
+        const actual = number(revenueRow[goalIndex + 1]);
+        const attainment = ratio(revenueRow[goalIndex + 2]);
+        if (goal === null && actual === null)
+            continue;
+        months.push({ month, goal: goal, actual: actual, attainment, adjustment: null });
+    }
+    const adjustmentRow = matrix.slice(headerIndex + 1).find((row) => row.some((cell) => /매출\s*조정분/.test(text(cell))));
+    if (adjustmentRow) {
+        for (const month of months) {
+            const goalIndex = monthIndexes.find((index) => {
+                for (let column = index; column >= 0; column--) {
+                    const parsed = parseMonth(monthRow[column]);
+                    if (parsed !== null)
+                        return parsed === month.month;
+                }
+                return false;
+            });
+            if (goalIndex !== undefined)
+                month.adjustment = number(adjustmentRow[goalIndex + 1]);
+        }
+    }
+    const firstMonthlyBhag = monthIndexes.find((index) => parseMonth(monthRow[index]) !== null) ?? monthIndexes[0];
+    const annualGoalIndex = headers.findIndex((cell, index) => index < firstMonthlyBhag && text(cell) === "목표");
+    const annualActualIndex = headers.findIndex((cell, index) => index < firstMonthlyBhag && text(cell) === "실적");
+    const annualAttainmentIndex = headers.findIndex((cell, index) => index < firstMonthlyBhag && /달성율|달성률/.test(text(cell)));
+    if (months.length === 0)
+        warnings.push("월별 BHAG 행은 찾았지만 월 라벨과 값을 연결하지 못했습니다.");
+    const detail=[];let group='채널';
+    for(const row of matrix.slice(headerIndex+2)){
+      const f=text(row[5]),g=text(row[6]),h=text(row[7]);
+      if(/상품별 실적/.test(f)){group='카테고리';continue;}
+      if(f==='구분'||f==='매출')continue;
+      const name=group==='채널'?(h==='B2B(특판)'?'특판':g||f):h||f;
+      if(!name||annualActualIndex<0||number(row[annualActualIndex])===null)continue;
+      if(group==='카테고리'&&!/^(센트|라이프스타일|특판|고메|기타\(고메 위탁수수료\)|매출 조정분|IC\(Mossy Wood\)|W\(White Bloom\)|J\(Mint Forest\)|침구\(베딩\)|타월류)$/.test(name))continue;
+      detail.push({group,name,goal:number(row[annualGoalIndex]),actual:number(row[annualActualIndex]),attainment:ratio(row[annualAttainmentIndex]),months:monthIndexes.map(i=>({month:parseMonth(monthRow[i]),goal:number(row[i]),actual:number(row[i+1]),attainment:ratio(row[i+2])})).filter(x=>x.month!==null)});
+    }
+    return {
+        detail,months: months.sort((a, b) => a.month - b.month),
+        annualGoal: annualGoalIndex >= 0 ? number(revenueRow[annualGoalIndex]) : null,
+        annualActual: annualActualIndex >= 0 ? number(revenueRow[annualActualIndex]) : null,
+        annualAttainment: annualAttainmentIndex >= 0 ? ratio(revenueRow[annualAttainmentIndex]) : null,
+        warnings,
+    };
+}
+function parseRevenueSheet(matrix, year) {
+    const metricIndex = findMetricRow(matrix, "판매량", "매출");
+    if (metricIndex < 0)
+        throw new Error("매출 현황 시트에서 주차별 판매량/매출 헤더를 찾지 못했습니다.");
+    const metricRow = matrix[metricIndex];
+    const periodByColumn = weekPeriodsByColumn(matrix, metricIndex, year);
+    const columns = new Map();
+    for (let index = 0; index < metricRow.length; index++) {
+        const period = periodByColumn.get(index);
+        if (!period)
+            continue;
+        const label = text(metricRow[index]);
+        const entry = columns.get(period.key) ?? { period, revenueIndex: -1, quantityIndex: null, growthIndex: null };
+        if (label === "매출" && entry.revenueIndex < 0)
+            entry.revenueIndex = index;
+        if (label === "판매량" && entry.quantityIndex === null)
+            entry.quantityIndex = index;
+        if (/증감율|증감률/.test(label) && entry.growthIndex === null)
+            entry.growthIndex = index;
+        columns.set(period.key, entry);
+    }
+    const weekColumns = [...columns.values()].filter((item) => item.revenueIndex >= 0).sort((a, b) => a.period.start.localeCompare(b.period.start));
+    if (weekColumns.length === 0)
+        throw new Error("주차별 기간과 매출 열을 연결하지 못했습니다.");
+    const firstWeekColumn = Math.min(...weekColumns.map((item) => item.revenueIndex));
+    const body = matrix.slice(metricIndex + 1);
+    // Grand total is in column B; C contains segment subtotals. Stop before the separate SKU table.
+    const totalIndex = body.findIndex(row => /^(총합|총계|전체합계)$/.test(text(row[1]).replace(/\s/g,'')));
+    const totalRow = totalIndex >= 0 ? body[totalIndex] : body.find(row => /^(총합|총계|전체합계)$/.test(text(row[0]).replace(/\s/g,'')));
+    if (!totalRow) throw Error('매출 현황의 전체 총합 행을 찾지 못했습니다.');
+    const main = totalIndex >= 0 ? body.slice(0,totalIndex) : body.slice(0,body.indexOf(totalRow));
+    const channelRows = []; let activeSegment='',activeChannel=null;
+    const special = {};
+    for(const row of main){
+      const b=text(row[1]),c=text(row[2]),d=text(row[3]);
+      if(/매출\s*차감|매출\s*조정분/.test(b)){special.adjustment=row;activeChannel=null;continue;}
+      if(/^특판$/.test(b)){special.special=row;activeChannel=null;continue;}
+      if(/위탁수수료/.test(b+' '+c)){special.commission=row;activeChannel=null;continue;}
+      if(/^(온라인|오프라인)$/.test(b)){activeSegment=b;activeChannel=null;}
+      if(/^(소계|총합|총계|합계)$/.test(c)||/^(소계|총합|총계|합계)$/.test(d)){activeChannel=null;continue;}
+      if(c) activeChannel=normalizeChannel(c)||{name:c,segment:activeSegment};
+      const category=normalizeCategory(d);
+      if(activeChannel && category && /^(온라인|오프라인)$/.test(activeSegment||activeChannel.segment))channelRows.push({segment:activeSegment||activeChannel.segment,channel:activeChannel.name,category,row});
+    }
+    const skuRows=[];let skuCategory='',skuName='';
+    for(const row of body.slice(body.indexOf(totalRow)+1)){
+      const b=text(row[1]),c=text(row[2]),d=text(row[3]);
+      if(b){skuCategory=normalizeCategory(b)||'';skuName='';}
+      if(c)skuName=c;
+      if(skuCategory&&skuName&&/^(온라인|오프라인)$/.test(d)&&! /합계|소계|총합/.test(skuName))skuRows.push({category:skuCategory,product:skuName,segment:d,row});
+    }
+
+    return weekColumns.map(({ period, revenueIndex, quantityIndex, growthIndex }, weekIndex) => {
+        const entries = channelRows.map((entry) => ({
+            ...entry,
+            revenue: number(entry.row[revenueIndex]) ?? 0,
+            quantity: quantityIndex === null ? 0 : number(entry.row[quantityIndex]) ?? 0,
+        }));
+        const channelTotals = new Map();
+        const categoryTotals = new Map();
+        for (const entry of entries) {
+            const channel = channelTotals.get(entry.channel) ?? { channel: entry.channel, segment: entry.segment, revenue: 0, quantity: 0 };
+            channel.revenue += entry.revenue;
+            channel.quantity += entry.quantity;
+            channelTotals.set(entry.channel, channel);
+            const category = categoryTotals.get(entry.category) ?? { category: entry.category, revenue: 0, quantity: 0 };
+            category.revenue += entry.revenue;
+            category.quantity += entry.quantity;
+            categoryTotals.set(entry.category, category);
+        }
+        const reportedRevenue = totalRow ? number(totalRow[revenueIndex]) : null;
+        const reportedQuantity = totalRow && quantityIndex !== null ? number(totalRow[quantityIndex]) : null;
+        const previousRevenue = weekIndex > 0 ? number(totalRow?.[weekColumns[weekIndex - 1].revenueIndex]) : null;
+        const derivedChange = reportedRevenue !== null && previousRevenue !== null && previousRevenue !== 0
+            ? reportedRevenue / previousRevenue - 1
+            : null;
+        const sourceChange = totalRow && growthIndex !== null ? ratio(totalRow[growthIndex]) : null;
+        const parts={online:0,offline:0,special:number(special.special?.[revenueIndex])??0,commission:number(special.commission?.[revenueIndex])??0,adjustment:number(special.adjustment?.[revenueIndex])??0};
+        for(const x of channelTotals.values())parts[x.segment==='온라인'?'online':'offline']+=x.revenue;
+        const sku=skuRows.map(x=>({category:x.category,product:x.product,segment:x.segment,revenue:number(x.row[revenueIndex]),quantity:quantityIndex===null?null:number(x.row[quantityIndex])})).filter(x=>x.revenue!==null);
+        return {
+            ...period,parts,sku,
+            revenue: reportedRevenue ?? (channelRows.some(entry => number(entry.row[revenueIndex]) !== null) ? [...channelTotals.values()].reduce((sum, item) => sum + item.revenue, 0) : null),
+            quantity: reportedQuantity ?? [...channelTotals.values()].reduce((sum, item) => sum + item.quantity, 0),
+            changeRate: sourceChange ?? derivedChange,
+            channels: [...channelTotals.values()].sort((a, b) => b.revenue - a.revenue),
+            categories: [...categoryTotals.values()].sort((a, b) => b.revenue - a.revenue),
+        };
+    });
+}
+async function parseRevenueFile(file) {
+    validateFile(file);
+    const xlsx = xlsxLocal;
+    const workbook = await readWorkbook(file, xlsx);
+    const summarySheet = findSheet(workbook, "summary");
+    const revenueSheet = findSheet(workbook, "매출 현황");
+    if (!summarySheet || !revenueSheet)
+        throw new Error("Summary와 매출 현황 시트가 모두 있는 파일을 선택해 주세요.");
+    const summaryMatrix = readMatrix(workbook, summarySheet, xlsx);
+    const revenueMatrix = readMatrix(workbook, revenueSheet, xlsx);
+    const year = findYear(summaryMatrix, findYear(revenueMatrix));
+    const summary = parseSummary(summaryMatrix);
+    const weeks = parseRevenueSheet(revenueMatrix, year);
+    const warnings = [...summary.warnings, ...(workbook.warnings || [])];
+    if (!weeks.some((week) => week.channels.length > 0))
+        warnings.push("채널/카테고리 행을 완전히 인식하지 못했습니다. 주간 총계는 파일의 총합 행을 사용합니다.");
+    if (weeks.some((week) => week.revenue === 0) && weeks.length > 1)
+        warnings.push("매출이 0원인 주차가 있습니다. 빈 셀과 실제 0원은 파일 값을 확인해 구분해 주세요.");
+    return { fileName: file.name, year, weeks, ...summary, warnings };
+}
+function parseKakaoWeeklySheet(matrix, year) {
+    let periodIndex = -1;
+    let periodCount = 0;
+    matrix.slice(0, 12).forEach((row, index) => {
+        const count = row.filter((cell) => /\d{1,2}\s*[/.]\s*\d{1,2}\s*[~–—-]\s*\d{1,2}/.test(text(cell))).length;
+        if (count > periodCount) {
+            periodIndex = index;
+            periodCount = count;
+        }
+    });
+    if (periodIndex < 0 || periodCount < 3)
+        throw new Error("카카오 주차 분석 시트에서 주차 날짜 헤더를 찾지 못했습니다.");
+    let metricIndex = -1;
+    let metricScore = 0;
+    for (let index = periodIndex + 1; index < Math.min(matrix.length, periodIndex + 5); index++) {
+        const row = matrix[index];
+        const score = ["주문금액", "유입수", "구매전환율", "주문건수"].reduce((total, token) => total + row.filter((cell) => text(cell) === token).length, 0);
+        if (score > metricScore) {
+            metricIndex = index;
+            metricScore = score;
+        }
+    }
+    if (metricIndex < 0)
+        throw new Error("카카오 주차 분석 시트에서 지표 헤더를 찾지 못했습니다.");
+    const parentMonths = matrix[Math.max(0, periodIndex - 1)] ?? [];
+    const periodRow = matrix[periodIndex];
+    const starts = [];
+    let activeMonth;
+    for (let column = 0; column < periodRow.length; column++) {
+        const month = parseMonth(parentMonths[column]);
+        if (month !== null)
+            activeMonth = month;
+        const period = parseWeekLabel(periodRow[column], year, activeMonth);
+        if (period)
+            starts.push({ column, period });
+    }
+    const next = matrix[metricIndex + 1] || [];
+    const headerRows = matrix.slice(metricIndex, Math.min(matrix.length, metricIndex + (text(next[1]) && text(next[2]) && !/상품명|카테고리/.test(text(next[2])) ? 1 : 2)));
+    const products = [];
+    const dataStart = metricIndex + headerRows.length;
+    let activeCategory="";
+    for (let rowIndex = dataStart; rowIndex < matrix.length; rowIndex++) {
+        const row = matrix[rowIndex];
+        const categoryCell=text(row[1]);
+        if(categoryCell)activeCategory=categoryCell;
+        const category=activeCategory;
+        const product = text(row[2]);
+        if (!category || !product || /^(상품명|합계|총합|소계|카테고리)$/i.test(product) || /합계|총합|소계/.test(category))
+            continue;
+        for (let weekIndex = 0; weekIndex < starts.length; weekIndex++) {
+            const { column: startColumn, period } = starts[weekIndex];
+            const endColumn = starts[weekIndex + 1]?.column ?? row.length;
+            const metricColumn = (matcher) => {
+                for (let col = startColumn; col < endColumn; col++) {
+                    if (headerRows.some((header) => matcher(text(header[col]))))
+                        return col;
+                }
+                return null;
+            };
+            const at = (matcher, asRatio = false) => {
+                const col = metricColumn(matcher);
+                return col === null ? null : (asRatio ? ratio(row[col]) : number(row[col]));
+            };
+            const orderAmount = at((value) => value === "주문금액");
+            if (orderAmount === null && !row.slice(startColumn, endColumn).some((value) => number(value) !== null))
+                continue;
+            products.push({
+                ...period,
+                category: normalizeCategory(category) ?? category,
+                product,
+                orderAmount,
+                visits: at((value) => value === "유입수"),
+                conversion: at((value) => value === "구매전환율", true),
+                orders: at((value) => value === "주문건수"),
+                giftOrders: at((value) => value === "선물구매"),
+                selfOrders: at((value) => value === "자기구매"),
+                giftShare: at((value) => value === "선물구매비중", true),
+                selfShare: at((value) => value === "자기구매비중", true),
+                wishChange: at((value) => /변동값/.test(value)),
+                wishStock: at((value)=>/위시\s*현황/.test(value)),
+            });
+        }
+    }
+    return products;
+}
+function kakaoExtra(workbook,year,products){
+ const periods=[...new Map(products.map(x=>[x.key,x])).values()];
+ const result={routes:[],keywords:[],customers:[]};
+ for(const [needle,kind,header] of [['카카오 유입데이터','routes','유입수'],['카카오 유입키워드','keywords','키워드'],['카카오 고객분석','customers','주문자수']]){
+  const sn=findSheet(workbook,needle);if(!sn)continue;const m=readMatrix(workbook,sn,xlsxLocal);
+  const hi=m.findIndex(row=>row.filter(x=>text(x)===header).length>=3);if(hi<2)continue;
+  const hr=m[hi],pr=m[hi-1],mr=m[hi-2];let month=null;const cols=[];
+  for(let i=0;i<pr.length;i++){month=parseMonth(mr[i])??month;let label=text(pr[i]);let p=parseWeekLabel(label,year,month);if(!p&&/^(\d+)주차/.test(label)){
+   let num=Number(label.match(/^(\d+)주차/)[1]);let candidates=periods.filter(x=>Number(x.end.slice(5,7))===month&&Number(text(x.label).match(/^(\d+)주차/)?.[1])===num);if(candidates.length===1)p=candidates[0];}
+   if(p)cols.push({i,p});}
+  for(let k=0;k<cols.length;k++){const {i,p}=cols[k];const end=cols[k+1]?.i??hr.length;const col=t=>hr.findIndex((v,j)=>j>=i&&j<end&&text(v).replace(/\s/g,'')===t);const at=(row,t)=>{let c=col(t);return c<0?null:number(row[c]);};
+   for(const row of m.slice(hi+1)){
+    if(kind==='routes'){let name=text(row[1]);if(!name||/합계|총합|소계/.test(name))continue;let visits=at(row,'유입수'),orders=at(row,'주문수'),amount=at(row,'주문금액');if([visits,orders,amount].some(x=>x!==null))result.routes.push({...p,name,visits,orders,amount});}
+    if(kind==='keywords'){let c=col('키워드'),name=text(row[c]);if(c<0||!name||!/^\d+$/.test(text(row[1])))continue;result.keywords.push({...p,name,rank:Number(row[1]),visits:at(row,'유입수'),products:at(row,'유입상품수')});}
+    if(kind==='customers'){let name=text(row[2]);if(!/^(기존|신규)$/.test(name))continue;result.customers.push({...p,name,buyers:at(row,'주문자수'),orders:at(row,'결제건수'),amount:at(row,'결제금액')});}
+   }
+  }
+ }return result;
+}
+async function parseKakaoWeeklyFile(file) {
+    validateFile(file);
+    const xlsx = xlsxLocal;
+    const workbook = await readWorkbook(file, xlsx);
+    const sheetName = findSheet(workbook, "카카오 판매데이터") ?? workbook.SheetNames[0];
+    if (!sheetName)
+        throw new Error("카카오 주차 분석 시트를 찾지 못했습니다.");
+    const matrix = readMatrix(workbook, sheetName, xlsx);
+    const year = findYear(matrix);
+    const products = parseKakaoWeeklySheet(matrix, year);
+    if (products.length === 0)
+        throw new Error("카카오 파일에서 상품별 주차 지표를 찾지 못했습니다.");
+    return {
+        fileName: file.name,
+        year,
+        products,...kakaoExtra(workbook,year,products),
+        warnings: ["카카오 주문금액은 주문 기준 지표입니다. Summary/매출 현황의 공식 매출과 합산하지 않습니다.", ...(workbook.warnings || [])],
+    };
+}
+const MEASURE_PATTERN = /(-?\d[\d,]*(?:\.\d+)?)\s*(억\s*원|천\s*만\s*원|백\s*만\s*원|만\s*원|원|건|개|세트|명|회|%)/g;
+const METRIC_LABELS = [
+    ["구매전환율", /구매\s*전환율|전환율/],
+    ["검색 유입", /검색\s*유입수|검색\s*유입/],
+    ["상품 유입수", /상품\s*유입수/],
+    ["유입수", /유입수|유입/],
+    ["주문건수", /주문\s*건수|주문건|주문\s*수/],
+    ["주문금액", /주문\s*금액|주문금액|주문액/],
+    ["선물구매 비중", /선물\s*구매\s*비중/],
+    ["자기구매 비중", /자기\s*구매\s*비중/],
+    ["판매량", /판매\s*수량|판매량|판매\s*개수/],
+    ["검색량", /검색량/],
+    ["매출", /매출|판매액|구매가/],
+    ["비중", /비중|비율/],
+];
+function parseMeasures(line) {
+    const result = [];
+    for (const match of line.matchAll(new RegExp(MEASURE_PATTERN.source, "g"))) {
+        const rawValue = Number(match[1].replace(/,/g, ""));
+        const rawUnit = match[2].replace(/\s/g, "");
+        if (!Number.isFinite(rawValue))
+            continue;
+        let value = rawValue;
+        let unit = rawUnit;
+        if (rawUnit.startsWith("억")) {
+            value *= 100_000_000;
+            unit = "원";
+        }
+        else if (rawUnit.startsWith("천만")) {
+            value *= 10_000_000;
+            unit = "원";
+        }
+        else if (rawUnit.startsWith("백만")) {
+            value *= 1_000_000;
+            unit = "원";
+        }
+        else if (rawUnit.startsWith("만")) {
+            value *= 10_000;
+            unit = "원";
+        }
+        result.push({ value, unit, index: match.index ?? 0, end: (match.index ?? 0) + match[0].length });
+    }
+    return result;
+}
+function metricLabel(line) {
+    for (const [label, pattern] of METRIC_LABELS) {
+        const match = pattern.exec(line);
+        if (match && match.index !== undefined)
+            return { label, index: match.index };
+    }
+    return null;
+}
+function metricSubject(line, endIndex) {
+    return line.slice(0, endIndex)
+        .replace(/^\s*(?:[-*•]|\d+[.)])\s*/, "")
+        .replace(/(?:전주|당주|이번\s*주|지난\s*주|최근\s*4주)\s*/g, "")
+        .replace(/[\s,;:·]+$/g, "")
+        .replace(/(?:의|은|는|이|가|도|에|에서)$/g, "")
+        .trim();
+}
+function fallbackMetricLabel(unit) {
+    if (unit === "원")
+        return "매출";
+    if (unit === "%")
+        return "비중";
+    if (unit === "건")
+        return "건수";
+    return `${unit} 지표`;
+}
+function subjectForMeasure(segment, measure, label) {
+    let beforeMetric = label ? segment.slice(0, label.index) : segment.slice(0, measure.index);
+    const boundaries = [",", ";", "·", "/", "및", "그리고", "반면"];
+    const latestBoundary = boundaries
+        .map((boundary) => ({ boundary, index: beforeMetric.lastIndexOf(boundary) }))
+        .filter((item) => item.index >= 0)
+        .sort((a, b) => b.index - a.index)[0];
+    if (latestBoundary)
+        beforeMetric = beforeMetric.slice(latestBoundary.index + latestBoundary.boundary.length);
+    return metricSubject(beforeMetric, beforeMetric.length)
+        .replace(/\d[\d,]*(?:\.\d+)?\s*(?:억\s*원|천\s*만\s*원|백\s*만\s*원|만\s*원|원|건|개|세트|명|회|%)\s*[()\s]*$/g, "")
+        .replace(/\b(?:약|대략|전주|당주|지난주|이번주)\b/g, "")
+        .replace(/약\s*$/g, "")
+        .replace(/(?:및|그리고)\s*$/g, "")
+        .trim();
+}
+function changeRateAfterMeasure(textAfter) {
+    const match = textAfter.match(/^\s*\(\s*([+-]?\d+(?:\.\d+)?)\s*%\s*\)/);
+    if (!match)
+        return null;
+    const value = Number(match[1]);
+    return Number.isFinite(value) ? value / 100 : null;
+}
+function comparisonMetric(line, section, lineIndex) {
+    const arrows = [...line.matchAll(/→|⇒|->|에서/g)];
+    if (arrows.length > 0) {
+        return arrows.flatMap((arrow, index) => {
+            const arrowIndex = arrow.index ?? 0;
+            const previousArrow = arrows[index - 1];
+            const nextArrow = arrows[index + 1];
+            const leftStart = previousArrow ? (previousArrow.index ?? 0) + previousArrow[0].length : 0;
+            const rightEnd = nextArrow?.index ?? line.length;
+            const leftText = line.slice(leftStart, arrowIndex);
+            const rightText = line.slice(arrowIndex + arrow[0].length, rightEnd);
+            const left = parseMeasures(leftText);
+            const right = parseMeasures(rightText);
+            if (left.length === 0 || right.length === 0)
+                return [];
+            const previous = left[left.length - 1];
+            const current = right[0];
+            if (previous.unit !== current.unit)
+                return [];
+            const unit = current.unit || previous.unit;
+            const labelMatch = metricLabel(leftText) ?? metricLabel(rightText) ?? metricLabel(line);
+            const changeKind = unit === "%" ? "points" : "rate";
+            const change = unit === "%"
+                ? current.value - previous.value
+                : changeRateAfterMeasure(rightText.slice(current.end)) ?? (previous.value === 0 ? null : current.value / previous.value - 1);
+            return [{
+                    id: `${lineIndex}-${arrowIndex}`,
+                    section,
+                    label: labelMatch?.label ?? fallbackMetricLabel(unit),
+                    subject: subjectForMeasure(leftText, previous, labelMatch),
+                    previous: previous.value,
+                    current: current.value,
+                    unit,
+                    change,
+                    changeKind,
+                    sourceLine: line.trim(),
+                }];
+        });
+    }
+    const measures = parseMeasures(line);
+    if (measures.length === 0)
+        return [];
+    const values = measures.filter((measure) => measure.unit !== "%");
+    const metrics = [];
+    values.forEach((current, valueIndex) => {
+        const segmentStart = Math.max(line.lastIndexOf("/", current.index), line.lastIndexOf(";", current.index), line.lastIndexOf("·", current.index)) + 1;
+        const segment = line.slice(segmentStart, values[valueIndex + 1]?.index ?? line.length);
+        const relativeMeasure = { ...current, index: current.index - segmentStart, end: current.end - segmentStart };
+        const labelMatch = metricLabel(segment) ?? metricLabel(line);
+        const change = changeRateAfterMeasure(segment.slice(relativeMeasure.end));
+        if (change === null && !labelMatch)
+            return;
+        metrics.push({
+            id: `${lineIndex}-${current.index}`,
+            section,
+            label: labelMatch?.label ?? fallbackMetricLabel(current.unit),
+            subject: subjectForMeasure(segment, relativeMeasure, labelMatch),
+            previous: null,
+            current: current.value,
+            unit: current.unit,
+            change,
+            changeKind: "rate",
+            sourceLine: line.trim(),
+        });
+    });
+    measures.forEach((current, index) => {
+        if (current.unit !== "%")
+            return;
+        const previousMeasure = measures[index - 1];
+        const isParentheticalChange = previousMeasure && line.slice(previousMeasure.end, current.index).includes("(");
+        if (isParentheticalChange)
+            return;
+        const labelMatch = metricLabel(line);
+        if (!labelMatch)
+            return;
+        metrics.push({
+            id: `${lineIndex}-${current.index}`,
+            section,
+            label: labelMatch.label,
+            subject: subjectForMeasure(line, current, labelMatch),
+            previous: null,
+            current: current.value,
+            unit: "%",
+            change: null,
+            changeKind: "points",
+            sourceLine: line.trim(),
+        });
+    });
+    return metrics;
+}
+function sectionHeading(line) {
+    const trimmed = line.trim();
+    const block = trimmed.match(/^■\s*(.+)$/);
+    if (block)
+        return block[1].trim();
+    const bracket = trimmed.match(/^\[([^\]]+)\]\s*(.*)$/);
+    if (bracket) {
+        const tail = bracket[2].split(/[:：]/)[0].trim();
+        return tail ? `${bracket[1].trim()} ${tail}` : bracket[1].trim();
+    }
+    const markdown = trimmed.match(/^#{1,3}\s+(.+)$/);
+    return markdown?.[1].trim() ?? null;
+}
+async function parseOverallNarrativeFile(file) {
+    const extension = file.name.split(".").pop()?.toLowerCase();
+    if (!extension || !["txt", "md"].includes(extension))
+        throw new Error("전체 분석 문안은 .txt 또는 .md 파일을 선택해 주세요.");
+    if (file.size > 2 * 1024 * 1024)
+        throw new Error("전체 분석 문안은 2MB 이하만 업로드할 수 있습니다.");
+    const originalText = (await file.text()).replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
+    if (!originalText.trim())
+        throw new Error("문안 파일이 비어 있습니다.");
+    const reportMatch=originalText.match(/(20\d{2})년\s*\d{1,2}월\s*\d+주차\s*\(([^)]+)\)/);
+    const period=reportMatch?parseWeekLabel(reportMatch[2],Number(reportMatch[1])):null;
+    const sectionMap = new Map();
+    const metrics = [];
+    let currentSection = "전체 분석";
+    const lines = originalText.split("\n");
+    lines.forEach((line, index) => {
+        const heading = sectionHeading(line);
+        if (heading)
+            currentSection = heading;
+        const content = line.trim();
+        if (content) {
+            const paragraphs = sectionMap.get(currentSection) ?? [];
+            paragraphs.push(content);
+            sectionMap.set(currentSection, paragraphs);
+            metrics.push(...comparisonMetric(content, currentSection, index));
+        }
+    });
+    return {
+        fileName: file.name,period,
+        metrics,
+        sections: [...sectionMap.entries()].map(([title, paragraphs]) => ({ title, paragraphs })),
+        originalText,
+        warnings: metrics.length === 0 ? ["문안에서 전주→당주 비교 수치를 찾지 못했습니다. 원문은 보존되며 시각화에는 수치가 추출된 문장이 필요합니다."] : [],
+    };
+}
+async function parseUpload(role, file) {
+    if (role === "revenue")
+        return { role, data: await parseRevenueFile(file) };
+    if (role === "kakaoWeekly")
+        return { role, data: await parseKakaoWeeklyFile(file) };
+    return { role, data: await parseOverallNarrativeFile(file) };
+}
+function validateFile(file) {
+    const extension = file.name.split(".").pop()?.toLowerCase();
+    if (!extension || extension !== "xlsx") {
+        throw new Error("엑셀 .xlsx 파일을 선택해 주세요. .xls는 Excel에서 다른 이름으로 저장해 주세요.");
+    }
+    if (file.size > MAX_FILE_SIZE)
+        throw new Error("파일 크기는 20MB 이하만 업로드할 수 있습니다.");
+}
+async function readWorkbook(file, xlsx) {
+    return await xlsx.read(await file.arrayBuffer(), { type: "array", cellDates: true, dense: true });
+}
+const $=id=>document.getElementById(id), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), fmt=x=>x==null||!Number.isFinite(x)?'—':new Intl.NumberFormat('ko-KR',{maximumFractionDigits:1}).format(x), won=x=>x==null||!Number.isFinite(x)?'—':new Intl.NumberFormat('ko-KR',{maximumFractionDigits:0}).format(x)+'원', compact=x=>x==null||!Number.isFinite(x)?'—':Math.abs(x)>=1e8?fmt(x/1e8)+'억원':Math.abs(x)>=1e4?fmt(x/1e4)+'만원':won(x), pct=x=>x==null||!Number.isFinite(x)?'—':(x*100).toFixed(1)+'%', delta=x=>x==null||!Number.isFinite(x)?'—':(x>0?'+':'')+pct(x), tone=x=>x==null?'':x>0?'up':x<0?'down':'', rate=(a,b)=>a==null||b==null||b===0?null:a/b-1, valid=x=>x!=null&&Number.isFinite(x), sum=a=>a.length&&a.every(valid)?a.reduce((s,x)=>s+x,0):null;
+let state={revenue:null,kakaoWeekly:null,overallNarrative:null}, errors={}, loading={}, token={}, week='', narrativeWeek='', demoMode=false, section='전체', metric='', kakaoFilter='전체';
+const roles=[['revenue','01　주간 매출 현황','Summary · 매출 현황 시트','.xlsx'],['kakaoWeekly','02　카카오톡 주차별 분석','상품 · 유입경로 · 검색 키워드 · 신규/기존 고객','.xlsx'],['overallNarrative','03　전체 분석 문안','월요일 보고 문안 (.txt · .md)','.txt,.md']];
+const labelWeek=w=>w?`${w.start} ~ ${w.end}`:'—';
+function uploads(){ $('status').textContent=Object.values(state).filter(Boolean).length+' / 3 연결';$('uploads').innerHTML=roles.map(([r,t,d,a])=>`<div class="upload" data-role="${r}"><h3>${t}</h3><p class="muted">${d}</p><div class="file-name">${esc(state[r]?.fileName||'')}</div><div class="error" role="alert">${esc(errors[r]||'')}</div><input hidden type="file" id="file-${r}" accept="${a}"><button class="small" ${loading[r]?'disabled':''} data-upload="${r}">${loading[r]?'읽는 중…':state[r]?'파일 변경':'파일 선택'}</button></div>`).join('');for(const [r] of roles){let el=document.querySelector(`[data-role="${r}"]`),input=$('file-'+r);el.querySelector('button').onclick=()=>input.click();input.onchange=()=>load(r,input.files[0]);el.ondragover=e=>{e.preventDefault();el.classList.add('drag')};el.ondragleave=()=>el.classList.remove('drag');el.ondrop=e=>{e.preventDefault();el.classList.remove('drag');load(r,e.dataTransfer.files[0]);};}}
+function today(){let d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}
+function latest(weeks){let filled=weeks.filter(w=>valid(w.revenue));let complete=filled.filter(w=>{let a=new Date(w.start+'T00:00Z'),b=new Date(w.end+'T00:00Z');return w.end<today()&&a.getUTCDay()===1&&b.getUTCDay()===0&&b-a===518400000});return (complete.at(-1)||filled.at(-1)||weeks.at(-1))?.key||'';}
+function reset(){state={revenue:null,kakaoWeekly:null,overallNarrative:null};errors={};loading={};token={};week='';narrativeWeek='';demoMode=false;section='전체';metric='';kakaoFilter='전체';$('paste').value='';uploads();render();}
+async function load(r,file){if(!file)return;if(demoMode)reset();const id=Symbol();token[r]=id;loading[r]=true;errors[r]='';uploads();try{let parsed=await parseUpload(r,file);if(token[r]!==id)return;state[r]=parsed.data;if(r==='revenue'){week=latest(parsed.data.weeks);if(state.overallNarrative?.period)narrativeWeek=parsed.data.weeks.find(x=>x.start===state.overallNarrative.period.start&&x.end===state.overallNarrative.period.end)?.key||'';}if(r==='overallNarrative'){narrativeWeek=state.revenue?.weeks.find(x=>x.start===parsed.data.period?.start&&x.end===parsed.data.period?.end)?.key||'';section='전체';metric='';}if(r==='kakaoWeekly')kakaoFilter='전체';}catch(e){if(token[r]===id)errors[r]=(e.message||'파일 읽기 실패')+(state[r]?' · 이전 파일 유지':'');}finally{if(token[r]===id){loading[r]=false;uploads();render();}}}
+function kpi(t,v,c='',cl=''){return `<div class="kpi"><div class="muted">${esc(t)}</div><div class="value ${cl}">${esc(v)}</div><div class="caption">${esc(c)}</div></div>`;}
+function panel(id,t,d,body,right=''){return `<section class="panel" ${id?`id="${id}"`:''}><div class="section-head"><div><h2>${esc(t)}</h2><p class="muted">${esc(d)}</p></div>${right}</div>${body}</section>`;}
+const empty=t=>`<div class="empty">${esc(t)}</div>`,warn=t=>`<div class="warning">${esc(t)}</div>`, legend=items=>`<div class="legend">${items.map(([t,c])=>`<span><i style="background:${c}"></i>${esc(t)}</span>`).join('')}</div>`;
+function table(head,rows){return rows.length?`<div class="tablewrap"><table><thead><tr>${head.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:empty('표시할 데이터가 없습니다.');}
+function bars(data,format=compact){const a=data.filter(x=>valid(x.value));if(!a.length)return empty('표시할 데이터가 없습니다.');const max=Math.max(1,...a.map(x=>Math.abs(x.value)));return `<div class="bars">${a.map(x=>`<div class="barrow"><span>${esc(x.name)}</span><div class="track"><i style="width:${Math.abs(x.value)/max*100}%;background:${x.value<0?'#b84943':x.color||'#4169ae'}"></i></div><span class="barval ${x.value<0?'negative':''}">${esc(format(x.value))}</span></div>`).join('')}</div>${a.some(x=>x.value<0)?'<p class="muted">음수 막대는 절댓값 길이로 표시됩니다.</p>':''}`;}
+function chart(data,series,selected,formatter=compact){if(!data.length||!data.some(d=>series.some(s=>valid(d[s.key]))))return empty('표시할 데이터가 없습니다.');const W=760,H=250,L=83,R=16,T=16,B=35,values=data.flatMap(d=>series.map(s=>d[s.key])).filter(valid),max=Math.max(0,...values),min=Math.min(0,...values),range=max-min||1,y=x=>T+(max-x)/range*(H-T-B),band=(W-L-R)/data.length,bw=Math.min(30,band*.72/series.length);let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="매출 비교 차트">`;for(let i=0;i<=4;i++){let v=min+range*i/4,yy=y(v);svg+=`<line x1="${L}" y1="${yy}" x2="${W-R}" y2="${yy}" stroke="#e4e9f0" stroke-dasharray="3 4"/><text x="${L-8}" y="${yy+4}" text-anchor="end" font-size="11" fill="#65758a">${esc(formatter(v))}</text>`;}data.forEach((d,i)=>{let cx=L+(i+.5)*band;if(d.id===selected)svg+=`<rect x="${L+i*band+2}" y="${T}" width="${band-4}" height="${H-T-B}" fill="#eaf0fa" rx="4"/>`;series.forEach((s,j)=>{let v=d[s.key];if(!valid(v))return;let yy=y(v),zero=y(0);svg+=`<rect x="${cx+(j-(series.length-1)/2)*bw-bw*.45}" y="${Math.min(yy,zero)}" width="${bw*.9}" height="${Math.max(.8,Math.abs(yy-zero))}" rx="2" fill="${s.color}"><title>${esc(d.label+' · '+s.name+' '+formatter(v))}</title></rect>`;});svg+=`<text x="${cx}" y="${H-13}" text-anchor="middle" font-size="11" fill="#65758a">${esc(d.label)}</text>`});return `<div class="chart">${svg}</svg></div>${legend(series.map(s=>[s.name,s.color]))}`;}
+function comparisons(current,prior,key){let p=new Map((prior||[]).map(x=>[x[key],x.revenue]));let c=new Map((current||[]).map(x=>[x[key],x.revenue]));return [...new Set([...c.keys(),...p.keys()])].map(name=>({name,now:c.get(name)??null,prev:p.get(name)??null})).map(x=>({...x,change:rate(x.now,x.prev),diff:valid(x.now)&&valid(x.prev)?x.now-x.prev:null})).sort((a,b)=>(b.now??-Infinity)-(a.now??-Infinity));}
+function compTable(items){return table(['구분','전주','당주','증감액','전주 대비'],items.map(x=>[esc(x.name),esc(won(x.prev)),esc(won(x.now)),`<span class="${tone(x.diff)}">${esc(x.diff==null?'—':(x.diff>0?'+':'')+won(x.diff))}</span>`,`<span class="${tone(x.change)}">${esc(delta(x.change))}</span>`]));}
+function narrativeHighlights(n){let lines=n.originalText.split('\n').map(x=>x.trim()).filter(Boolean),major=[],current=null;for(const line of lines){if(/^■/.test(line)){current={title:line.replace(/^■\s*/,''),lines:[]};major.push(current);}else if(current)current.lines.push(line);}let action=major.find(x=>/^주요 액션/.test(x.title));let overview=major.find(x=>/^전체 요약/.test(x.title));let actionRows=[];if(action){let a=action.lines.filter(x=>! /^(구분|주요 액션)$/.test(x));for(let i=0;i+1<a.length;i+=2)actionRows.push([esc(a[i]),esc(a[i+1])]);}return `<div class="twocol"><div><h3>보고 문안 · 전체 요약 원문</h3>${overview?`<div class="summary">${overview.lines.slice(0,12).map(x=>`<div>${esc(x)}</div>`).join('')}</div>`:empty('전체 요약 제목 없음')}</div><div><h3>보고 문안 · 주요 액션</h3>${actionRows.length?table(['구분','주요 액션'],actionRows):empty('주요 액션 표 없음')}</div></div>`;}
+function render(){let r=state.revenue,k=state.kakaoWeekly,n=state.overallNarrative;let w=r?.weeks.find(x=>x.key===week),idx=r?.weeks.indexOf(w)??-1,prev=idx>0?r.weeks[idx-1]:null,exactPrev=prev&&new Date(w.start)-new Date(prev.end)===86400000&&new Date(w.start).getUTCDay()===1&&new Date(w.end)-new Date(w.start)===518400000&&new Date(prev.end)-new Date(prev.start)===518400000?prev:null;let out=demoMode?'<div class="demo">예시 데이터 · 아래 수치는 모두 가상의 테스트용 값입니다.</div>':'';if(!r){out+=panel('weekly','주간 실적','매출 엑셀을 연결하면 주요 지표가 나타납니다.',empty('주간 매출 현황 엑셀을 먼저 선택하세요.'));}else{let m=r.months.find(m=>m.month===Number(w?.end.slice(5,7))),ch=w?.channels||[],cats=w?.categories||[],chan=comparisons(ch,exactPrev?.channels,'channel'),cat=comparisons(cats,exactPrev?.categories,'category'),growth=exactPrev?rate(w?.revenue,exactPrev.revenue):null;let chTotal=ch.length?sum(ch.map(x=>x.revenue)):null,discrep=valid(chTotal)&&valid(w?.revenue)?w.revenue-chTotal-(w.parts?.special??0)-(w.parts?.commission??0)+(w.parts?.adjustment??0):null;let sel=`<label id="weekpick" class="split muted">보고 주차 <select id="week">${r.weeks.map(x=>`<option value="${esc(x.key)}" ${x.key===week?'selected':''}>${esc(labelWeek(x))}${valid(x.revenue)?'':' (미입력)'}</option>`).join('')}</select></label>`;out+=`<div class="section-head"><div><h2>주간 실적</h2><p class="muted">${esc(labelWeek(w))} · 주간 원본 / Summary는 별도 기준</p></div>${sel}</div><div class="kpis">${kpi('주간 매출',won(w?.revenue),'매출 현황 원본')}${kpi('전주 대비',delta(growth),exactPrev?'전주 '+won(exactPrev.revenue):'연속된 완전 주차 비교 없음',tone(growth))}${kpi('연간 누계',compact(r.annualActual),'파일 최신 Summary · 달성률 '+pct(r.annualAttainment??(r.annualGoal>0&&valid(r.annualActual)?r.annualActual/r.annualGoal:null)))}${kpi(`${m?.month??'당'}월 BHAG`,pct(m?(m.attainment??(m.goal>0&&valid(m.actual)?m.actual/m.goal:null)):null),m?compact(m.actual)+' / '+compact(m.goal):'Summary 값 없음')}</div>`;
+// Annual attainment is supplied by Summary; do not reconstruct historical YTD from a later snapshot.
+let insights=[];if(valid(w?.revenue)&&valid(exactPrev?.revenue))insights.push(`주간 매출 ${won(w.revenue)} · 전주 대비 ${delta(growth)} (${w.revenue-exactPrev.revenue>0?'+':''}${won(w.revenue-exactPrev.revenue)})`);let changes=chan.filter(x=>valid(x.diff));let up=changes.filter(x=>x.diff>0).sort((a,b)=>b.diff-a.diff)[0],down=changes.filter(x=>x.diff<0).sort((a,b)=>a.diff-b.diff)[0];if(up)insights.push(`인식 채널 중 최대 증가: ${up.name} +${won(up.diff)}`);if(down)insights.push(`인식 채널 중 최대 감소: ${down.name} ${won(down.diff)}`);if(valid(discrep)&&Math.abs(discrep)>1)insights.push(`총계와 구성 항목 대사 차이: ${won(discrep)} · 미인식 행 및 조정분 확인 필요`);out+=panel('','이번 주 핵심 포인트','수치에 근거한 자동 요약 · 원인 추정은 하지 않습니다.',insights.length?`<div class="summary">${insights.map(x=>`<div>${esc(x)}</div>`).join('')}</div>`:empty('비교 가능한 자료를 연결해 주세요.'));
+if(w?.parts){const q=w.parts,p=exactPrev?.parts;const pieces=[['오프라인 일반 판매',q.offline,p?.offline],['온라인 일반 판매',q.online,p?.online],['특판',q.special,p?.special],['고메 위탁수수료',q.commission,p?.commission],['매출차감 조정분',-q.adjustment,p?-p.adjustment:null]];let gap=w.revenue-(q.online+q.offline+q.special+q.commission-q.adjustment);out+=panel('bridge','총매출 구성 및 증감 요인','일반 판매 + 특판 + 위탁수수료 − 매출차감 조정분 · VAT 제외',`<div class="kpis">${kpi('일반 판매',won(q.online+q.offline),p?'전주 대비 '+delta(rate(q.online+q.offline,p.online+p.offline)):'')}${kpi('특판',won(q.special),'총매출 대비 '+pct(w.revenue?q.special/w.revenue:null))}${kpi('위탁수수료',won(q.commission),'일반 판매와 분리')}${kpi('매출차감 조정분',won(q.adjustment),'총매출에서 차감')}</div><div class="twocol"><div><h3>당주 매출 구성</h3>${bars(pieces.map(([name,value])=>({name,value,color:value<0?'#b84943':'#4169ae'})),won)}</div><div><h3>전주 대비 증감 기여액</h3>${bars(pieces.filter(x=>valid(x[2])).map(([name,now,old])=>({name,value:now-old,color:now-old>=0?'#158068':'#b84943'})),won)}</div></div>${compTable(pieces.map(([name,now,prev])=>({name,now,prev,diff:valid(prev)?now-prev:null,change:prev>0?rate(now,prev):null})))}<p class="muted">대사 차이: ${won(gap)} · ${Math.abs(gap)<1?'총매출 일치':'원본 확인 필요'}</p>`);}
+if(valid(r.annualGoal)&&valid(r.annualActual)&&m)out+=`<div class="kpis">${kpi('연간 BHAG 잔여',won(r.annualGoal-r.annualActual),'연간 목표 '+won(r.annualGoal))}${kpi('월 BHAG 잔여',won(m.goal-m.actual),'Summary 기준')}</div>`;
+for(let a of r.warnings||[])out+=warn(a);if(!exactPrev)out+=warn('전주 대비는 연속된 월요일~일요일 주차가 있을 때만 계산합니다. 원본 증감률: '+pct(w?.changeRate));if(valid(w?.changeRate)&&valid(growth)&&Math.abs(w.changeRate-growth)>.001)out+=warn('원본 증감률 '+pct(w.changeRate)+'와 직접 계산 '+pct(growth)+'가 다릅니다. 원본 기준을 확인하세요.');
+let hist=r.weeks.filter(x=>x.start<=w?.start&&valid(x.revenue)).slice(-12).map(x=>({label:x.start.slice(5).replace('-','/'),id:x.key,rev:x.revenue}));out+=panel('trend','주간 매출 추이','선택 주차까지 최근 12개 입력 주차 · 원본값',chart(hist,[{key:'rev',name:'주간 매출',color:'#4169ae'}],week));let monthData=r.months.map(x=>({label:x.month+'월',id:x.month,goal:x.goal,actual:x.actual}));out+=panel('','월별 BHAG · Summary 실적','현재 업로드 파일의 월별 스냅샷 · 과거 선택 주차 시점의 누계는 아님',chart(monthData,[{key:'goal',name:'BHAG',color:'#c6d0df'},{key:'actual',name:'실적',color:'#4169ae'}],m?.month)+table(['월','BHAG','실적','달성률','조정분'],r.months.map(x=>[x.month+'월',won(x.goal),won(x.actual),pct(x.attainment??(x.goal>0&&valid(x.actual)?x.actual/x.goal:null)),won(x.adjustment)])));
+let segs=['온라인','오프라인'].map(name=>({name,value:ch.some(x=>x.segment===name)?sum(ch.filter(x=>x.segment===name).map(x=>x.revenue)):null,color:name==='온라인'?'#4169ae':'#158068'}));out+=panel('channels','채널 · 카테고리별 매출','일반 판매 기준 · 특판·위탁수수료·조정분 별도',`<div class="twocol"><div><h3>온라인 / 오프라인 일반 판매</h3>${bars(segs)}${valid(chTotal)&&chTotal!==0?`<p class="muted">일반 판매 합계 ${won(chTotal)} · 온라인 비중 ${pct(segs[0].value==null?null:segs[0].value/chTotal)}</p>`:''}</div><div><h3>일반 판매 카테고리별 당주 매출</h3>${bars(cats.map(x=>({name:x.category,value:x.revenue})))}</div></div><h3 style="margin-top:24px">채널별 전주 대비</h3>${compTable(chan)}<h3 style="margin-top:24px">카테고리별 전주 대비</h3>${compTable(cat)}`);}
+if(r?.detail?.length){let channels=r.detail.filter(x=>x.group==='채널'),categories=r.detail.filter(x=>x.group==='카테고리');const rows=arr=>arr.map(x=>{let a=x.months.find(y=>y.month===Number(w?.end.slice(5,7)));return [esc(x.name),won(x.actual),pct(x.attainment),won(a?.actual),pct(a?.attainment)];});out+=panel('annual-detail','연간 누계 · 채널 및 카테고리 BHAG','Summary 최신 스냅샷 · 온라인/오프라인 소계와 하위 항목을 합산하지 마세요. 오프라인 소계에는 특판 포함.',`<div class="twocol"><div><h3>주요 채널 연간 누계</h3>${bars(channels.filter(x=>! /^(온라인|오프라인|매출 조정분|기타)/.test(x.name)).sort((a,b)=>b.actual-a.actual).slice(0,10).map(x=>({name:x.name,value:x.actual})))}</div><div><h3>상품군 연간 누계</h3>${bars(categories.filter(x=>/^(센트|라이프스타일|특판|고메)$/.test(x.name)).map(x=>({name:x.name,value:x.actual})))}</div></div><h3>채널별 목표 달성 현황</h3>${table(['구분','연간 실적','연간 달성률','선택 월 실적','월 달성률'],rows(channels))}<h3>상품군별 목표 달성 현황</h3>${table(['구분','연간 실적','연간 달성률','선택 월 실적','월 달성률'],rows(categories))}`);}
+if(w?.sku?.length){let sku=w.sku.filter(x=>x.revenue!==0).sort((a,b)=>b.revenue-a.revenue);let old=new Map((exactPrev?.sku||[]).map(x=>[x.product+'|'+x.segment,x]));out+=panel('sku','상품별 매출 상세','매출 현황 하단 상품별 표 · 채널 구분은 온라인/오프라인만 제공',`<div class="twocol"><div><h3>오프라인 상품 매출 TOP 8</h3>${bars(sku.filter(x=>x.segment==='오프라인').slice(0,8).map(x=>({name:x.product,value:x.revenue})))}</div><div><h3>온라인 상품 매출 TOP 8</h3>${bars(sku.filter(x=>x.segment==='온라인').slice(0,8).map(x=>({name:x.product,value:x.revenue})))}</div></div>${table(['상품','구분','전주 매출','당주 매출','판매량','증감률'],sku.map(x=>{let p=old.get(x.product+'|'+x.segment);return[esc(x.product),esc(x.segment),won(p?.revenue),won(x.revenue),fmt(x.quantity),delta(rate(x.revenue,p?.revenue))]}))}`);}
+let products=k&&w?k.products.filter(x=>x.start===w.start&&x.end===w.end):[];let kb;if(!k)kb=empty('카카오톡 주차별 분석 엑셀을 연결해 주세요.');else if(!w)kb=empty('매출 엑셀을 연결하여 보고 주차를 선택하세요.');else if(k.year!==r.year)kb=warn('파일 연도가 다릅니다. 카카오 통계를 연결하지 않습니다.');else if(!products.length)kb=warn('선택한 날짜 범위와 정확히 일치하는 카카오 주차가 없습니다.');else{let cats=[...new Set(products.map(x=>x.category))],filtered=products.filter(x=>kakaoFilter==='전체'||x.category===kakaoFilter).sort((a,b)=>(b.orderAmount??-Infinity)-(a.orderAmount??-Infinity)),orders=sum(filtered.map(x=>x.orders)),visits=sum(filtered.map(x=>x.visits)),gift=sum(filtered.map(x=>x.giftOrders)),self=sum(filtered.map(x=>x.selfOrders));kb=`<div class="split" style="margin-bottom:14px"><label class="muted">카테고리 <select id="kfilter">${['전체',...cats].map(x=>`<option ${x===kakaoFilter?'selected':''}>${esc(x)}</option>`).join('')}</select></label><span class="muted">${filtered.length}개 상품 행 · 값이 누락된 경우 합계 미표시</span></div><div class="kpis">${kpi('주문금액',compact(sum(filtered.map(x=>x.orderAmount))),'공식 매출과 별도')}${kpi('주문건수',fmt(orders),'상품별 합계')}${kpi('상품 유입수',fmt(visits),'상품별 합계 · 순방문자 아님')}${kpi('선물구매 비중',pct(valid(gift)&&valid(self)&&gift+self>0?gift/(gift+self):null),'선물 / (선물+자기) 주문건 기준')}</div><div class="twocol"><div><h3>주문금액 TOP 8</h3>${bars(filtered.filter(x=>valid(x.orderAmount)).slice(0,8).map(x=>({name:x.product,value:x.orderAmount,color:'#b88b48'})))}</div><div><h3>상품별 유입수 TOP 8</h3>${bars([...filtered].sort((a,b)=>(b.visits??-Infinity)-(a.visits??-Infinity)).filter(x=>valid(x.visits)).slice(0,8).map(x=>({name:x.product,value:x.visits})),fmt)}</div></div><h3 style="margin-top:22px">전체 상품 상세 지표</h3>${table(['상품','주문금액','주문건','유입','전환율','선물 비중','자기 비중'],filtered.map(x=>[esc(x.product)+'<div class="muted">'+esc(x.category)+'</div>',won(x.orderAmount),fmt(x.orders),fmt(x.visits),pct(x.conversion),pct(x.giftShare),pct(x.selfShare)]))}`;}out+=panel('kakao','카카오톡 선물하기 분석','주문 기준 · 매출 현황 및 Summary 공식 매출에 합산하지 않습니다.',(k?.warnings||[]).filter(x=>!x.startsWith('카카오 주문금액')).map(warn).join('')+kb);
+if(products.length&&k.year===r.year){let old=new Map(k.products.filter(x=>x.start===exactPrev?.start&&x.end===exactPrev?.end).map(x=>[x.product,x]));let rows=products.filter(x=>x.orderAmount>0||old.get(x.product)?.orderAmount>0).sort((a,b)=>(b.orderAmount??0)-(a.orderAmount??0));out+=panel('kakao-change','카카오 상품별 전주 비교','주문금액 및 상품 유입 · 전환율 비교. 주문과 매출 인식은 별개.',table(['상품','전주 주문금액','당주 주문금액','증감률','전주 유입','당주 유입','전주 전환율','당주 전환율'],rows.map(x=>{let p=old.get(x.product);return[esc(x.product),won(p?.orderAmount),won(x.orderAmount),delta(rate(x.orderAmount,p?.orderAmount)),fmt(p?.visits),fmt(x.visits),pct(p?.conversion),pct(x.conversion)]})));}
+if(k&&w&&k.year===r.year){const match=(x,period)=>x.start===period?.start&&x.end===period?.end;let routes=(k.routes||[]).filter(x=>match(x,w)),keywords=(k.keywords||[]).filter(x=>match(x,w)),customers=(k.customers||[]).filter(x=>match(x,w));let priorRoutes=new Map((k.routes||[]).filter(x=>match(x,exactPrev)).map(x=>[x.name,x])),priorKeywords=new Map((k.keywords||[]).filter(x=>match(x,exactPrev)).map(x=>[x.name,x]));if(routes.length||keywords.length||customers.length){out+=panel('kakao-extra','카카오 유입 · 고객 분석','카카오 엑셀의 별도 시트에서 읽은 주문 기준 지표',`<div class="twocol"><div><h3>유입 경로별 주문금액</h3>${bars(routes.filter(x=>valid(x.amount)&&x.amount!==0).sort((a,b)=>b.amount-a.amount).map(x=>({name:x.name,value:x.amount})))}</div><div><h3>검색 키워드 TOP 10</h3>${bars(keywords.slice(0,10).map(x=>({name:x.name,value:x.visits})),fmt)}</div></div><h3>유입 경로 비교</h3>${table(['경로','전주 유입','당주 유입','전주 주문','당주 주문','당주 주문금액','유입 대비 주문'],routes.map(x=>{let p=priorRoutes.get(x.name);return[esc(x.name),fmt(p?.visits),fmt(x.visits),fmt(p?.orders),fmt(x.orders),won(x.amount),pct(x.visits>0&&valid(x.orders)?x.orders/x.visits:null)]}))}<h3>상위 검색 키워드</h3>${table(['순위','키워드','전주 유입','당주 유입','증감','유입상품수'],keywords.map(x=>{let p=priorKeywords.get(x.name);return[fmt(x.rank),esc(x.name),fmt(p?.visits),fmt(x.visits),p?fmt(x.visits-p.visits):'전주 목록 없음',fmt(x.products)]}))}<h3>신규 / 기존 고객</h3>${table(['구분','주문자수','결제건수','결제금액'],customers.map(x=>[esc(x.name),fmt(x.buyers),fmt(x.orders),won(x.amount)]))}<p class="muted">유입수는 중복 포함 가능. 전주 상위 키워드 목록에 없다는 것은 유입 0을 의미하지 않습니다. 고객 데이터는 원본의 개인정보 보호 제한에 따라 오차가 있을 수 있습니다.</p>`);}}
+let nb;if(!n)nb=empty('문안 파일을 연결하거나 상단에 원문을 붙여넣으세요.');else{let sections=[...new Set(n.metrics.map(x=>x.section))],ms=n.metrics.filter(x=>section==='전체'||x.section===section),pick=ms.find(x=>x.id===metric)||ms[0];let value=(v,u)=>v==null?'—':u==='원'?won(v):fmt(v)+u,change=x=>x.changeKind==='points'?(x.change==null?'—':(x.change>0?'+':'')+fmt(x.change)+'%p'):delta(x.change);nb=`<div class="split"><label class="muted">문안 적용 주차 (자동 인식 · 변경 가능) <select id="nweek"><option value="">미지정</option>${(r?.weeks||[]).map(x=>`<option value="${esc(x.key)}" ${x.key===narrativeWeek?'selected':''}>${esc(labelWeek(x))}</option>`).join('')}</select></label></div>${(!narrativeWeek||narrativeWeek!==week)?warn('문안 적용 주차가 현재 보고 주차와 다르거나 미지정입니다. 아래 문안은 별도 자료로 확인하세요.'):''}${narrativeHighlights(n)}${warn('문안은 정규식으로 수치 후보를 추출합니다. AI 요약이 아니며 주체·단위·증감률은 근거 문장과 대조해야 합니다.')}${(n.warnings||[]).map(warn).join('')}<div class="split" style="margin:15px 0"><label class="muted">구간 <select id="nsection">${['전체',...sections].map(x=>`<option ${x===section?'selected':''}>${esc(x)}</option>`).join('')}</select></label><label class="muted">지표 <select id="nmetric">${ms.map(x=>`<option value="${esc(x.id)}" ${x.id===pick?.id?'selected':''}>${esc((x.subject?x.subject+' · ':'')+x.label)}</option>`).join('')}</select></label></div>${pick?`<div class="twocol"><div><h3>${esc(pick.subject+' '+pick.label)} · 추출 후보</h3>${chart([{label:'전주',v:pick.previous},{label:'당주',v:pick.current}],[{key:'v',name:pick.label,color:'#b88b48'}],null,v=>value(v,pick.unit))}</div><div><h3>근거 문장</h3><p class="source">${esc(pick.sourceLine)}</p><p class="muted">변화 ${esc(change(pick))}</p></div></div>`:''}${table(['추출 항목','전주','당주','변화','근거 문장'],ms.map(x=>[esc(x.subject+' '+x.label),esc(value(x.previous,x.unit)),esc(value(x.current,x.unit)),esc(change(x)),`<div class="source">${esc(x.sourceLine)}</div>`]))}<details><summary>전체 보고 문안 원문</summary><pre>${esc(n.originalText)}</pre></details>`;}out+=panel('narrative','전체 분석 문안','보고 문안의 숫자와 원문을 함께 확인',nb);$('report').innerHTML=out;let on=(id,fn)=>{let e=$(id);if(e)e.onchange=fn;};on('week',e=>{week=e.target.value;kakaoFilter='전체';render()});on('kfilter',e=>{kakaoFilter=e.target.value;render()});on('nweek',e=>{narrativeWeek=e.target.value;render()});on('nsection',e=>{section=e.target.value;metric='';render()});on('nmetric',e=>{metric=e.target.value;render()});}
+$('reset').onclick=reset;$('print').onclick=()=>window.print();$('applyPaste').onclick=()=>{let s=$('paste').value;if(s.trim())load('overallNarrative',new File([s],'직접 입력.txt',{type:'text/plain'}));else {errors.overallNarrative='문안을 입력해 주세요.';uploads();}};
+$('demo').onclick=()=>{reset();demoMode=true;let dates=[['2026-11-09','2026-11-15'],['2026-11-16','2026-11-22'],['2026-11-23','2026-11-29'],['2026-11-30','2026-12-06']],rev=[4200000,5100000,3900000,6200000];let weeks=dates.map(([start,end],i)=>{let revenue=rev[i],channels=[{channel:'카카오톡 선물하기',segment:'온라인',revenue:revenue*.5,quantity:20},{channel:'자사몰',segment:'온라인',revenue:revenue*.25,quantity:15},{channel:'PHC 부티크',segment:'오프라인',revenue:revenue*.25,quantity:10}];return{key:start,start,end,label:start,revenue,quantity:45,changeRate:i?rate(revenue,rev[i-1]):null,channels,categories:[{category:'센트',revenue:revenue*.65},{category:'라이프스타일',revenue:revenue*.35}]}});state.revenue={fileName:'예시_매출 현황.xlsx',year:2026,weeks,months:Array.from({length:12},(_,i)=>({month:i+1,goal:40000000,actual:i<11?22000000+i*900000:6200000,attainment:null,adjustment:null})),annualGoal:480000000,annualActual:297700000,annualAttainment:297700000/480000000,warnings:[]};week=weeks.at(-1).key;let products=Array.from({length:6},(_,i)=>({...weeks.at(-1),category:i<4?'센트':'라이프스타일',product:['디퓨저 A','룸스프레이 B','캔들 C','디퓨저 D','타월 세트','베개 세트'][i],orderAmount:1000000-i*140000,visits:550-i*67,orders:20-i*3,conversion:(20-i*3)/(550-i*67),giftOrders:12-i*2,selfOrders:8-i,giftShare:(12-i*2)/(20-i*3),selfShare:(8-i)/(20-i*3)}));state.kakaoWeekly={fileName:'예시_카카오.xlsx',year:2026,products,warnings:[]};let text='■ 전체 요약\n주간 매출 390만원 → 620만원\n■ 카카오톡\n디퓨저 A 주문금액 60만원 → 100만원\n구매전환율 3.0% → 3.6%';state.overallNarrative={fileName:'예시_보고 문안.txt',originalText:text,metrics:text.split('\n').flatMap((x,i)=>comparisonMetric(x,i<2?'전체 요약':'카카오톡',i)),warnings:[]};narrativeWeek=week;uploads();render();};uploads();render();
+
+</script></body></html>
